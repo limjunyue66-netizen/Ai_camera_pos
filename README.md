@@ -10,9 +10,15 @@ Cashiers photograph products with a phone camera → **Google Gemini** identifie
 
 ## Screenshots
 
-| Login | Dashboard | POS + AI Camera |
-|-------|-----------|-----------------|
-| ![Login](docs/screenshots/login.png) | ![Dashboard](docs/screenshots/dashboard.png) | ![POS](docs/screenshots/pos.png) |
+Real captures from the local app:
+
+| Login | Dashboard |
+|-------|-----------|
+| ![Login](docs/screenshots/login.png) | ![Dashboard](docs/screenshots/dashboard.png) |
+
+| POS | Sales |
+|-----|-------|
+| ![POS](docs/screenshots/pos.png) | ![Sales](docs/screenshots/sales.png) |
 
 ## Features
 

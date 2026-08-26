@@ -1,0 +1,8 @@
+{
+  "name": "ai-scan-pos-tools",
+  "private": true,
+  "description": "Dev helpers only (screenshot capture). Not required to run the POS app.",
+  "devDependencies": {
+    "playwright": "^1.55.0"
+  }
+}

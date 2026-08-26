@@ -1,21 +1,21 @@
 # Screenshots
 
-Place UI screenshots here for the GitHub README.
+These PNGs are **real captures** from the local running app (`http://localhost/Ai_scan_pos_system/`).
 
-Suggested files:
-
-| File | Content |
-|------|---------|
-| `login.png` | Login page |
+| File | Page |
+|------|------|
+| `login.png` | Login |
 | `dashboard.png` | Admin dashboard |
-| `pos.png` | POS + AI camera |
-| `receipt.png` | Receipt print view |
+| `pos.png` | POS |
+| `sales.png` | Admin sales |
 
-### How to capture (Windows)
+### Re-capture
 
-1. Open the app in Chrome: `http://localhost/Ai_scan_pos_system/`
-2. Press `Win + Shift + S` to snip
-3. Save PNGs into this folder with the names above
-4. Refresh the README image links
+With Apache running and Node.js installed:
 
-Demo / mock images may be included for preview; replace them with your real UI captures before publishing if you prefer.
+```bash
+cd scripts
+npm install
+npx playwright install chromium
+node capture_screenshots.js
+```
