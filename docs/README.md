@@ -3,6 +3,7 @@
 | File | Description |
 |------|-------------|
 | [SETUP.md](SETUP.md) | Full install & Gemini setup |
+| [SECURITY.md](SECURITY.md) | What is hidden from GitHub |
 | [screenshots/](screenshots/) | UI screenshots for README / GitHub |
 
 ## Quick links

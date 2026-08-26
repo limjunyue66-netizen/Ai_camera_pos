@@ -1,18 +1,31 @@
+# Local secrets — never commit
 config/database.php
 config/secrets.php
+.env
+.env.*
+*.pem
+*.key
+
+# Uploaded product images
 uploads/products/*
 !uploads/products/.gitkeep
 !uploads/products/.htaccess
+
+# OS / IDE
 *.log
 .DS_Store
 Thumbs.db
 .idea/
 .vscode/
 *.tmp
+
+# One-off local scripts
 database/clear_cancelled.php
 database/fix_*.php
 database/try_*.php
 database/probe_*.php
 database/_*.php
+
+# Screenshot tooling
 scripts/node_modules/
 scripts/package-lock.json

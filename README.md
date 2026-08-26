@@ -103,11 +103,25 @@ Ai_scan_pos_system/
 
 ## Security
 
+**Hidden from GitHub (gitignored):**
+
+- `config/database.php` — your MySQL password
+- `config/secrets.php` — your Gemini API key
+
+Copy from examples only:
+
+```bash
+copy config\database.example.php config\database.php
+copy config\secrets.example.php config\secrets.php
+```
+
+Also:
+
 - Password hashing (`password_hash`)
 - PDO prepared statements
 - CSRF protection
 - Admin / cashier roles
-- `config/database.php` & `config/secrets.php` are **gitignored** — never commit real keys
+- See [docs/SECURITY.md](docs/SECURITY.md)
 
 ## License
 
