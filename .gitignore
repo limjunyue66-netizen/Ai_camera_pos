@@ -1,0 +1,16 @@
+config/database.php
+config/secrets.php
+uploads/products/*
+!uploads/products/.gitkeep
+!uploads/products/.htaccess
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.tmp
+database/clear_cancelled.php
+database/fix_*.php
+database/try_*.php
+database/probe_*.php
+database/_*.php
